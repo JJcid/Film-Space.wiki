@@ -20,7 +20,7 @@ php artisan make:model Role -mf
 
 ### Creación de una migración
 
-####`Para crear una tabla con relación N:M no creamos un modelo, creamos una migración`
+#### `Para crear una tabla con relación N:M no creamos un modelo, creamos una migración`
 
 ```php
 php artisan make:migration create_table_course_student
@@ -28,7 +28,7 @@ php artisan make:migration create_table_course_student
 
 Esta tabla no tendrá modelo y solo tendrá migración dado que es una tabla de relación N:M.
 
-**! IMPORTANTE ¡**
+**¡ IMPORTANTE !**
 
 `Cuando creamos la migración debemos de tener en cuenta en la definición de la función 'create' que debemos de poner el nombre de las dos tablas en singular, separadas por una barra baja '_' y en orden alfabético, Laravel necesita esta sintáxis para encontrar la tabla y relacionar correctamente los modelos de las dos tablas en esta tabla de relación`
 
