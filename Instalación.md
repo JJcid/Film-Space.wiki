@@ -1,4 +1,4 @@
-###Antes de empezar
+### Antes de empezar
 
 Antes de instalar Laravel es necesario instalar [Composer](https://getcomposer.org/download/) y [Homebrew (MacOS)](https://brew.sh/index_es).
 
@@ -6,7 +6,7 @@ Ahora vamos a instalar un entorno de desarrollo exclusivo de MacOS llamado [Vale
 
 
 
-####Instalar Valet
+#### Instalar Valet
 
 * Actualizamos Homebrew
 
