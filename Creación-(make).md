@@ -20,7 +20,7 @@ php artisan make:model Role -mf
 
 ### Creación de una migración
 
-#### `Para crear una tabla con relación N:M no creamos un modelo, creamos una migración`
+##### `Para crear una tabla con relación N:M no creamos un modelo, creamos una migración`
 
 ```php
 php artisan make:migration create_table_course_student
